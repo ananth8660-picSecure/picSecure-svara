@@ -1,5 +1,7 @@
 <div align="center">
 
+<a href="https://github.com/ananth8660-picSecure"><img src="https://raw.githubusercontent.com/ananth8660-picSecure/ananth8660-picSecure/main/assets/icons/svara-original.webp" alt="Original PicSecure Svara app logo" width="112" /></a>
+
 # PicSecure Svara
 
 ### Your voice. Your control.
@@ -53,7 +55,7 @@ Svara aims to make everyday device interactions simpler through conversational v
 
 Created within the **PicSecure** ecosystem by a developer focused on Angular, mobile software, privacy-conscious product engineering, and user experience.
 
-**Developer:** [GitHub profile](https://github.com/ananth8660-picSecure)
+**Developer:** [Founder & Senior Software Developer portfolio](https://github.com/ananth8660-picSecure) · [PicSecure website](https://picsecure.in)
 
 ---
 
