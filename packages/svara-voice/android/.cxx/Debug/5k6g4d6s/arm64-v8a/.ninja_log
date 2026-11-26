@@ -1,0 +1,23 @@
+# ninja log v5
+2952	3212	8173810234828042	C:/Users/anant/Desktop/Projects/PicSecure-AI-Assist-Svara/PicSecure-Svara/packages/svara-voice/android/build/intermediates/cxx/Debug/5k6g4d6s/obj/arm64-v8a/libsvara_denoise.so	5d6d21d8014fa78c
+1051	2952	8173810232151598	CMakeFiles/svara_denoise.dir/wakenet/wakenet.c.o	67911bf625964bfa
+55	1064	8173810213004970	CMakeFiles/svara_denoise.dir/svara_denoise_jni.c.o	3ba6bb4f1ef295c
+26	1313	8173810215923009	CMakeFiles/svara_denoise.dir/rnnoise/denoise.c.o	12662792c6cfa517
+65	1062	8173810213105284	CMakeFiles/svara_denoise.dir/rnnoise/rnn.c.o	3762f64442ac7b97
+106	1063	8173810212984895	CMakeFiles/svara_denoise.dir/rnnoise/celt_lpc.c.o	1562c26e2f291bb4
+75	1065	8173810212984895	CMakeFiles/svara_denoise.dir/rnnoise/rnn_reader.c.o	475d1c95229b6c12
+95	1315	8173810215943098	CMakeFiles/svara_denoise.dir/rnnoise/kiss_fft.c.o	a0652f8116228004
+84	1051	8173810213223007	CMakeFiles/svara_denoise.dir/rnnoise/rnn_data.c.o	64f82fe43915342d
+1037	1442	8173810217174885	CMakeFiles/svara_denoise.dir/rnnoise/pitch.c.o	42cbf48760657760
+116	1036	8173810213105284	CMakeFiles/svara_denoise.dir/svara_wakenet_jni.c.o	d21fa4555c18dbed
+202	394	8173868316433498	CMakeFiles/svara_denoise.dir/svara_wakenet_jni.c.o	d21fa4555c18dbed
+50	503	8173868317283355	CMakeFiles/svara_denoise.dir/svara_denoise_jni.c.o	3ba6bb4f1ef295c
+229	532	8173868317895299	CMakeFiles/svara_denoise.dir/rnnoise/celt_lpc.c.o	1562c26e2f291bb4
+193	537	8173868317737439	CMakeFiles/svara_denoise.dir/rnnoise/rnn_reader.c.o	475d1c95229b6c12
+181	545	8173868318053150	CMakeFiles/svara_denoise.dir/rnnoise/rnn.c.o	3762f64442ac7b97
+173	579	8173868318389010	CMakeFiles/svara_denoise.dir/rnnoise/rnn_data.c.o	64f82fe43915342d
+219	664	8173868319159467	CMakeFiles/svara_denoise.dir/rnnoise/pitch.c.o	42cbf48760657760
+26	794	8173868320594524	CMakeFiles/svara_denoise.dir/rnnoise/denoise.c.o	12662792c6cfa517
+395	950	8173868322174695	CMakeFiles/svara_denoise.dir/rnnoise/kiss_fft.c.o	a0652f8116228004
+504	2732	8173868339893857	CMakeFiles/svara_denoise.dir/wakenet/wakenet.c.o	67911bf625964bfa
+2732	3221	8173868344503624	C:/Users/anant/Desktop/Projects/PicSecure-AI-Assist-Svara/PicSecure-Svara/packages/svara-voice/android/build/intermediates/cxx/Debug/5k6g4d6s/obj/arm64-v8a/libsvara_denoise.so	5d6d21d8014fa78c

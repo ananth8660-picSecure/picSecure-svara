@@ -1,0 +1,130 @@
+{
+  "name": "picsecure-svara",
+  "version": "8.7.7",
+  "private": true,
+  "scripts": {
+    "start": "ng serve --host 0.0.0.0",
+    "build": "node scripts/sync-version.mjs && ng build && node scripts/prepare-offline.mjs",
+    "test": "node scripts/verify.mjs",
+    "android:add": "npx cap add android",
+    "android:sync": "npm run build && npx cap sync android",
+    "android:open": "npx cap open android",
+    "android:bridge": "node scripts/install-android-bridge.mjs",
+    "android:prepare": "node scripts/prepare-android.mjs",
+    "android:preflight": "node scripts/android-build-preflight.mjs",
+    "verify:offline": "node scripts/verify-offline.mjs",
+    "verify:architecture": "node scripts/verify-architecture.mjs",
+    "test:intents": "node scripts/test-offline-intents.mjs",
+    "test:android-bridge": "node scripts/test-android-bridge.mjs",
+    "verify:all": "node scripts/run-source-checks.mjs",
+    "desktop:start": "npm run build && electron .",
+    "desktop:package": "npm run build && electron-builder --win nsis --x64",
+    "android:debug-apk": "node scripts/android-sdk-setup.mjs --check && npm run android:prepare && node scripts/build-debug-apk.mjs",
+    "android:sdk": "node scripts/android-sdk-setup.mjs",
+    "android:apk": "npm run android:debug-apk --",
+    "android:install": "node scripts/install-apk.mjs",
+    "android:phone": "npm run android:debug-apk -- --notifications && node scripts/install-apk.mjs",
+    "release:check": "node scripts/check-release-blockers.mjs",
+    "test:sdk": "cd packages/svara-sdk && npm test",
+    "test:kotlin": "node packages/svara-voice/test/run-kotlin-tests.mjs",
+    "android:release-aab": "node scripts/android-sdk-setup.mjs --check && node scripts/build-release-aab.mjs",
+    "live:init": "node scripts/live-update.mjs init",
+    "release:live": "node scripts/live-update.mjs",
+    "android:keystore": "node scripts/release-signing.mjs",
+    "clean:stale": "node scripts/remove-stale-files.mjs",
+    "search:deploy": "node scripts/search-server.mjs",
+    "test:search-server": "node --test functions/search-core.test.js functions/ai-core.test.js",
+    "ai:deploy": "node scripts/ai-server.mjs",
+    "ai:deploy:free": "node scripts/ai-cloudflare.mjs",
+    "test:ask-server": "node --test cloud/svara-ask/test/core.test.mjs",
+    "ai:check": "node scripts/ai-check.mjs",
+    "ai:token": "node scripts/ai-token.mjs"
+  },
+  "dependencies": {
+    "@angular/animations": "^20.3.0",
+    "@angular/common": "^20.3.0",
+    "@angular/compiler": "^20.3.0",
+    "@angular/core": "^20.3.0",
+    "@angular/forms": "^20.3.0",
+    "@angular/platform-browser": "^20.3.0",
+    "@angular/router": "^20.3.0",
+    "@capacitor/android": "^7.4.0",
+    "@capacitor/app": "^7.1.2",
+    "@capacitor/core": "^7.4.0",
+    "@capgo/capacitor-updater": "7.53.0",
+    "@fontsource/inter": "^5.3.0",
+    "@fontsource/noto-sans-devanagari": "^5.3.0",
+    "@fontsource/noto-sans-telugu": "^5.3.0",
+    "@noble/ed25519": "2.3.0",
+    "@picsecure/svara-voice": "file:packages/svara-voice",
+    "rxjs": "~7.8.2",
+    "tslib": "^2.8.1",
+    "zone.js": "~0.15.1"
+  },
+  "devDependencies": {
+    "@angular-devkit/build-angular": "^20.3.0",
+    "@angular/cli": "^20.3.0",
+    "@angular/compiler-cli": "^20.3.0",
+    "@capacitor/cli": "^7.4.0",
+    "airports-json": "^1.0.0",
+    "cities.json": "^1.1.66",
+    "electron": "^33.4.11",
+    "electron-builder": "^25.1.8",
+    "typescript": "~5.9.2"
+  },
+  "optionalDependencies": {
+    "koffi": "3.3.8"
+  },
+  "main": "desktop/main.cjs",
+  "build": {
+    "appId": "in.picsecure.svara.desktop",
+    "productName": "PicSecure Svara",
+    "directories": {
+      "output": "dist-desktop"
+    },
+    "files": [
+      "desktop/**/*",
+      "!desktop/native/**",
+      "www/browser/**/*",
+      "package.json"
+    ],
+    "asar": true,
+    "win": {
+      "target": [
+        "nsis"
+      ],
+      "icon": "branding/store/svara-play-icon-512.png"
+    },
+    "nsis": {
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true
+    },
+    "asarUnpack": [
+      "desktop/voice/**",
+      "**/node_modules/koffi/**",
+      "**/node_modules/@koromix/**"
+    ],
+    "extraResources": [
+      {
+        "from": "offline-models/en",
+        "to": "models/en"
+      },
+      {
+        "from": "offline-models/hi",
+        "to": "models/hi"
+      },
+      {
+        "from": "offline-models/te",
+        "to": "models/te"
+      },
+      {
+        "from": "offline-models/spk",
+        "to": "models/spk"
+      },
+      {
+        "from": "desktop/native/win32-x64",
+        "to": "vosk"
+      }
+    ]
+  }
+}

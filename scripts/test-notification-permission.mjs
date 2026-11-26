@@ -1,0 +1,13 @@
+import assert from 'node:assert/strict';
+import {readFileSync} from 'node:fs';
+const read=f=>readFileSync(new URL('../'+f,import.meta.url),'utf8');
+const plugin=read('android-native/kotlin/SvaraAndroidPlugin.kt');
+assert.match(plugin,/Permission\(alias = "reminderNotifications"/);
+assert.match(plugin,/requestPermissionForAlias\("reminderNotifications"/);
+assert.match(plugin,/@PermissionCallback/);
+assert.match(plugin,/Build.VERSION.SDK_INT < 33/);
+const service=read('src/app/core/native-reminders.service.ts');
+assert.match(service,/requestReminderNotificationPermission/);
+assert.match(read('src/app/features/reminders.component.ts'),/this\.nativeReminders\.requestNotifications\(\)/);
+assert.match(read('src/app/core/ui-text.ts'),/enableNotifications: 'Enable notifications'/);
+console.log('PASS: opt-in native notification permission request and UI wiring');

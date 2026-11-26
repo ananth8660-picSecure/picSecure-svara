@@ -1,0 +1,22 @@
+{
+  "name": "@picsecure/svara-sdk",
+  "version": "0.1.0",
+  "description": "Svara personal voice assistant SDK: skills, Voice ID gate and per-user encrypted storage for PicSecure apps.",
+  "license": "UNLICENSED",
+  "private": true,
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": { "types": "./dist/index.d.ts", "default": "./dist/index.js" },
+    "./angular": { "types": "./dist/angular/index.d.ts", "default": "./dist/angular/index.js" }
+  },
+  "files": ["dist", "README.md"],
+  "sideEffects": false,
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "npm run build && node --test test/*.test.mjs"
+  },
+  "peerDependencies": { "@angular/core": ">=16" },
+  "peerDependenciesMeta": { "@angular/core": { "optional": true } }
+}

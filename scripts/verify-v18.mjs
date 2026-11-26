@@ -1,0 +1,3 @@
+import assert from 'node:assert/strict';import{readFileSync}from'node:fs';
+const k=readFileSync('android-native/kotlin/SvaraAndroidPlugin.kt','utf8');const v=readFileSync('src/app/core/voice.service.ts','utf8');const a=readFileSync('src/app/core/alarms.service.ts','utf8');
+assert.match(k,/AlarmClock.ACTION_SET_ALARM/);assert.match(k,/AlarmClock.EXTRA_SKIP_UI, false/);assert.match(v,/NativeActions.scheduleCalendarReminder/);assert.match(v,/may be delayed/);assert.match(a,/setTimeout\(\(\) => this.schedule\(\), 60_000\)/);console.log('PASS v1.8 Android Clock handoff and alarm retry');

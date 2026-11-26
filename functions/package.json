@@ -1,0 +1,11 @@
+{
+  "name": "svara-search",
+  "private": true,
+  "description": "Svara web answers: forwards questions to Brave Search with the owner's key kept secret on the server.",
+  "main": "index.js",
+  "engines": { "node": "22" },
+  "dependencies": {
+    "firebase-admin": "^13.0.0",
+    "firebase-functions": "^6.6.0"
+  }
+}

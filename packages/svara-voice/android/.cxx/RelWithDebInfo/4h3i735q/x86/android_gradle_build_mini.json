@@ -1,0 +1,27 @@
+{
+  "buildFiles": [
+    "C:\\Users\\anant\\Desktop\\Projects\\PicSecure-AI-Assist-Svara\\PicSecure-Svara\\packages\\svara-voice\\android\\src\\main\\cpp\\CMakeLists.txt"
+  ],
+  "cleanCommandsComponents": [
+    [
+      "C:\\Users\\anant\\.svara\\android-sdk\\cmake\\3.22.1\\bin\\ninja.exe",
+      "-C",
+      "C:\\Users\\anant\\Desktop\\Projects\\PicSecure-AI-Assist-Svara\\PicSecure-Svara\\packages\\svara-voice\\android\\.cxx\\RelWithDebInfo\\4h3i735q\\x86",
+      "clean"
+    ]
+  ],
+  "buildTargetsCommandComponents": [
+    "C:\\Users\\anant\\.svara\\android-sdk\\cmake\\3.22.1\\bin\\ninja.exe",
+    "-C",
+    "C:\\Users\\anant\\Desktop\\Projects\\PicSecure-AI-Assist-Svara\\PicSecure-Svara\\packages\\svara-voice\\android\\.cxx\\RelWithDebInfo\\4h3i735q\\x86",
+    "{LIST_OF_TARGETS_TO_BUILD}"
+  ],
+  "libraries": {
+    "svara_denoise::@6890427a1f51a3e7e1df": {
+      "artifactName": "svara_denoise",
+      "abi": "x86",
+      "output": "C:\\Users\\anant\\Desktop\\Projects\\PicSecure-AI-Assist-Svara\\PicSecure-Svara\\packages\\svara-voice\\android\\build\\intermediates\\cxx\\RelWithDebInfo\\4h3i735q\\obj\\x86\\libsvara_denoise.so",
+      "runtimeFiles": []
+    }
+  }
+}

@@ -1,0 +1,12 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'unsafe-inline'; script-src 'self'">
+<style>
+ html,body{margin:0;background:transparent;overflow:hidden;user-select:none}
+ /* The ring drags the bubble; the centre is the button. */
+ .ring{position:fixed;inset:0;border-radius:50%;-webkit-app-region:drag;background:radial-gradient(circle,#0b1630 60%,#6d8bff 61%,#6d8bff 66%,transparent 67%)}
+ button{position:absolute;inset:9px;border:0;border-radius:50%;padding:0;background:#0b1630 url(bubble-emblem.webp) center/88% no-repeat;cursor:pointer;-webkit-app-region:no-drag}
+ button:focus-visible{outline:2px solid #22d3ee}
+</style></head>
+<body><div class="ring"></div><button id="b" title="Talk to Svara (right-click to hide)" aria-label="Talk to Svara"></button>
+<script src="bubble.js"></script></body></html>

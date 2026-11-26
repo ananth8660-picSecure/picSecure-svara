@@ -1,0 +1,17 @@
+import {readFileSync} from 'node:fs';
+import assert from 'node:assert/strict';
+const read = f => readFileSync(new URL('../'+f, import.meta.url),'utf8');
+const store=read('android-native/kotlin/SvaraReminderStore.kt');
+const plugin=read('android-native/kotlin/SvaraAndroidPlugin.kt');
+const receiver=read('android-native/kotlin/SvaraReminderReceiver.kt');
+const speech=read('android-native/kotlin/SvaraOfflineSpeechPlugin.kt');
+const install=read('scripts/install-android-bridge.mjs');
+assert.match(store,/\.commit\(\)/);
+assert.match(store,/REMINDER_PERSISTENCE_FAILED/);
+assert.ok(plugin.indexOf('SvaraReminderStore.save(context, id, at, label)')<plugin.indexOf('SvaraReminderStore.schedule(context, id, at, label)'));
+assert.match(plugin,/SvaraReminderStore.cancel\(context, id\); throw e/);
+assert.match(receiver,/\.setContentText\(scheduled\.third\)/);
+assert.match(receiver,/scheduled\.second > System\.currentTimeMillis\(\) \+ 1_000L/);
+assert.match(speech,/@PluginMethod fun listen\(call: PluginCall\) \{\s*val language/);
+assert.match(install,/android:allowBackup="false"/);
+console.log('PASS v4.4: durable reminder metadata, safe rollback, non-early notifications, language validation, backup opt-out');

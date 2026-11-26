@@ -1,0 +1,39 @@
+{
+  "builds": [
+    {
+      "version": "8.4.0",
+      "native": "af6947a2b1c77346a962de4bb63cdde44b39097e903ff679d9d900bea6aa422e",
+      "builtAt": "2026-11-21T02:12:30.960Z"
+    },
+    {
+      "version": "8.5.0",
+      "native": "693e5da0221c19adf798f59b1206a683164ad8a5d731dde7955ce2ea02e2c89a",
+      "builtAt": "2026-11-22T02:19:53.698Z"
+    },
+    {
+      "version": "8.5.1",
+      "native": "a0c90087ca4c3289508770c7b5eca0545b1df01957ebc30cbd170f9080f8daf0",
+      "builtAt": "2026-11-22T02:35:35.793Z"
+    },
+    {
+      "version": "8.6.0",
+      "native": "0bd776fd8530d13e5f2fd3185f7374f02c29956d9dca988aa8ed0b6bb7dea4a0",
+      "builtAt": "2026-11-22T12:07:02.769Z"
+    },
+    {
+      "version": "8.7.1",
+      "native": "cb97ab42ccf2d1bc61d21fcf7811acffb23be36ddc035c173eccfb794dca7290",
+      "builtAt": "2026-11-25T11:06:22.333Z"
+    },
+    {
+      "version": "8.7.4",
+      "native": "41b877c00811be5d654ec27fdb51163bf25982736ed75efa105e1d5faff3966a",
+      "builtAt": "2026-11-25T14:39:55.326Z"
+    },
+    {
+      "version": "8.7.7",
+      "native": "afb0814f93f8db8e4beae89e40f627ac7ad08326b3204bc5d6f0085680b7c971",
+      "builtAt": "2026-11-26T09:00:03.722Z"
+    }
+  ]
+}

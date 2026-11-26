@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <uses-permission android:name="android.permission.RECORD_AUDIO" />
+    <!-- "Hey Svara" while the app is closed: a visible, user-started microphone service. -->
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_MICROPHONE" />
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+    <!-- After a restart: offer "tap to turn on" (the microphone is never started without the user). -->
+    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
+    <!-- Optional, granted by the user in Settings: lets "Hey Svara" open the app directly instead of via a notification. -->
+    <uses-permission android:name="android.permission.SYSTEM_ALERT_WINDOW" />
+    <!-- Listening through a Bluetooth/wired headset microphone (e.g. a helmet headset). Install-time permission. -->
+    <uses-permission android:name="android.permission.MODIFY_AUDIO_SETTINGS" />
+    <queries>
+        <intent><action android:name="android.intent.action.TTS_SERVICE" /></intent>
+        <!-- Android's on-device speech recogniser (best in noise). -->
+        <intent><action android:name="android.speech.RecognitionService" /></intent>
+    </queries>
+    <application>
+        <service
+            android:name="in.picsecure.svara.voice.SvaraWakeService"
+            android:exported="false"
+            android:foregroundServiceType="microphone" />
+        <!-- "Hey Svara" with the app closed: Svara in front for the request (1 px, see-through, touches pass), so the
+             speech recogniser hears and other apps can be opened. Own task, never in Recents. -->
+        <activity
+            android:name="in.picsecure.svara.voice.AssistActivity"
+            android:exported="false"
+            android:theme="@android:style/Theme.Translucent.NoTitleBar"
+            android:taskAffinity=""
+            android:launchMode="singleInstance"
+            android:excludeFromRecents="true"
+            android:noHistory="false"
+            android:configChanges="orientation|screenSize|screenLayout|keyboardHidden|uiMode|density" />
+        <receiver android:name="in.picsecure.svara.voice.WakeBootReceiver" android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.BOOT_COMPLETED" />
+                <action android:name="android.intent.action.MY_PACKAGE_REPLACED" />
+            </intent-filter>
+        </receiver>
+    </application>
+</manifest>

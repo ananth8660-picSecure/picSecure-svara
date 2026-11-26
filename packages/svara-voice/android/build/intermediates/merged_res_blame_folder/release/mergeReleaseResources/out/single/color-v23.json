@@ -1,0 +1,38 @@
+[
+    {
+        "merged": "in.picsecure.svara.voice.picsecure-svara-voice-release-35:/color-v23/abc_btn_colored_borderless_text_material.xml",
+        "source": "in.picsecure.svara.voice.picsecure-svara-voice-appcompat-1.7.0-25:/color-v23/abc_btn_colored_borderless_text_material.xml"
+    },
+    {
+        "merged": "in.picsecure.svara.voice.picsecure-svara-voice-release-35:/color-v23/abc_btn_colored_text_material.xml",
+        "source": "in.picsecure.svara.voice.picsecure-svara-voice-appcompat-1.7.0-25:/color-v23/abc_btn_colored_text_material.xml"
+    },
+    {
+        "merged": "in.picsecure.svara.voice.picsecure-svara-voice-release-35:/color-v23/abc_tint_seek_thumb.xml",
+        "source": "in.picsecure.svara.voice.picsecure-svara-voice-appcompat-1.7.0-25:/color-v23/abc_tint_seek_thumb.xml"
+    },
+    {
+        "merged": "in.picsecure.svara.voice.picsecure-svara-voice-release-35:/color-v23/abc_tint_btn_checkable.xml",
+        "source": "in.picsecure.svara.voice.picsecure-svara-voice-appcompat-1.7.0-25:/color-v23/abc_tint_btn_checkable.xml"
+    },
+    {
+        "merged": "in.picsecure.svara.voice.picsecure-svara-voice-release-35:/color-v23/abc_tint_default.xml",
+        "source": "in.picsecure.svara.voice.picsecure-svara-voice-appcompat-1.7.0-25:/color-v23/abc_tint_default.xml"
+    },
+    {
+        "merged": "in.picsecure.svara.voice.picsecure-svara-voice-release-35:/color-v23/abc_tint_switch_track.xml",
+        "source": "in.picsecure.svara.voice.picsecure-svara-voice-appcompat-1.7.0-25:/color-v23/abc_tint_switch_track.xml"
+    },
+    {
+        "merged": "in.picsecure.svara.voice.picsecure-svara-voice-release-35:/color-v23/abc_tint_spinner.xml",
+        "source": "in.picsecure.svara.voice.picsecure-svara-voice-appcompat-1.7.0-25:/color-v23/abc_tint_spinner.xml"
+    },
+    {
+        "merged": "in.picsecure.svara.voice.picsecure-svara-voice-release-35:/color-v23/abc_tint_edittext.xml",
+        "source": "in.picsecure.svara.voice.picsecure-svara-voice-appcompat-1.7.0-25:/color-v23/abc_tint_edittext.xml"
+    },
+    {
+        "merged": "in.picsecure.svara.voice.picsecure-svara-voice-release-35:/color-v23/abc_color_highlight_material.xml",
+        "source": "in.picsecure.svara.voice.picsecure-svara-voice-appcompat-1.7.0-25:/color-v23/abc_color_highlight_material.xml"
+    }
+]

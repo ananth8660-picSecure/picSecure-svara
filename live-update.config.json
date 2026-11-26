@@ -1,0 +1,6 @@
+{
+  "$comment": "Live updates (npm run release:live). baseUrl = where manifest.json and bundles are hosted (https). publicKey is filled by npm run live:init; the private key never goes in the project.",
+  "baseUrl": "",
+  "publicKey": "",
+  "deploy": { "type": "firebase", "project": "", "site": "" }
+}

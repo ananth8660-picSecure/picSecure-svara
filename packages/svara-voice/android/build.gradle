@@ -1,0 +1,48 @@
+ext {
+    kotlinVersion = project.hasProperty('kotlin_version') ? rootProject.ext.kotlin_version : '2.0.21'
+}
+
+buildscript {
+    ext.kotlin_version = project.hasProperty('kotlin_version') ? rootProject.ext.kotlin_version : '2.0.21'
+    repositories { google(); mavenCentral() }
+    dependencies {
+        classpath 'com.android.tools.build:gradle:8.7.2'
+        classpath "org.jetbrains.kotlin:kotlin-gradle-plugin:$kotlin_version"
+    }
+}
+
+apply plugin: 'com.android.library'
+apply plugin: 'kotlin-android'
+
+android {
+    namespace "in.picsecure.svara.voice"
+    compileSdk project.hasProperty('compileSdkVersion') ? rootProject.ext.compileSdkVersion : 35
+    defaultConfig {
+        minSdkVersion project.hasProperty('minSdkVersion') ? rootProject.ext.minSdkVersion : 23
+        targetSdkVersion project.hasProperty('targetSdkVersion') ? rootProject.ext.targetSdkVersion : 35
+        consumerProguardFiles 'proguard-rules.pro'
+    }
+    compileOptions { sourceCompatibility JavaVersion.VERSION_21; targetCompatibility JavaVersion.VERSION_21 }
+    kotlinOptions { jvmTarget = '21' }
+    lint { abortOnError false }
+    // RNNoise neural noise filter (src/main/cpp). Gradle downloads the NDK/CMake it needs on the first build; if it
+    // can't, install "NDK (Side by side)" and "CMake" in Android Studio → SDK Manager → SDK Tools.
+    externalNativeBuild { cmake { path 'src/main/cpp/CMakeLists.txt'; version '3.22.1' } }
+}
+
+repositories { google(); mavenCentral() }
+
+dependencies {
+    implementation project(':capacitor-android')
+    implementation "org.jetbrains.kotlin:kotlin-stdlib:$kotlinVersion"
+    // Capacitor's Plugin.getActivity() returns AppCompatActivity; capacitor-android keeps AppCompat to itself
+    // (implementation, not api), so a plugin that touches `activity` must depend on it directly.
+    implementation "androidx.appcompat:appcompat:${project.hasProperty('androidxAppCompatVersion') ? rootProject.ext.androidxAppCompatVersion : '1.7.0'}"
+    implementation "androidx.core:core:${project.hasProperty('androidxCoreVersion') ? rootProject.ext.androidxCoreVersion : '1.15.0'}"
+    // ActivityResult for the device-credential screen (authenticate() on Android 6–9).
+    implementation "androidx.activity:activity:${project.hasProperty('androidxActivityVersion') ? rootProject.ext.androidxActivityVersion : '1.9.2'}"
+    // Google Play builds: each voice language is an on-demand asset pack (LanguagePacks.kt). Harmless when sideloaded.
+    implementation 'com.google.android.play:asset-delivery:2.3.0'
+    // Fully on-device recognition and x-vector speaker model support. JNA is pulled in transitively.
+    implementation 'com.alphacephei:vosk-android:0.3.47'
+}

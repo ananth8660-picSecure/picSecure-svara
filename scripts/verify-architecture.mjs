@@ -1,0 +1,13 @@
+import assert from 'node:assert/strict';
+import {readFileSync} from 'node:fs';
+const f=p=>readFileSync(p,'utf8');
+const nav=f('src/app/core/navigation.ts');const meta=f('src/app/core/screen-metadata.ts');
+const sw=f('src/sw.js');const network=f('src/app/core/connectivity.service.ts');
+const voice=f('src/app/core/voice.service.ts');const alarm=f('src/app/core/alarms.service.ts');
+assert.equal((nav.match(/"path":/g)||[]).length,24,'24 screens required');
+assert.match(meta,/SCREEN_METADATA/);assert.match(meta,/offline:/);
+assert.match(sw,/caches\.match/);assert.match(sw,/url\.origin!==self\.location\.origin/);
+assert.match(network,/navigator\.onLine/);assert.match(network,/AbortController/);
+assert.match(voice,/cannot force-close/);assert.match(voice,/parseAlarmCommand/);
+assert.match(alarm,/Keep Svara open/);
+console.log('PASS: 24 screen metadata, offline shell, connectivity handling, no false app close or closed-browser alarm claims');

@@ -1,0 +1,12 @@
+import {readFileSync} from 'node:fs';
+import assert from 'node:assert/strict';
+const native=readFileSync(new URL('../android-native/kotlin/SvaraInCallService.kt',import.meta.url),'utf8');
+const activity=readFileSync(new URL('../android-native/kotlin/SvaraCallActivity.kt',import.meta.url),'utf8');
+const plugin=readFileSync(new URL('../android-native/kotlin/SvaraAndroidPlugin.kt',import.meta.url),'utf8');
+assert.match(native,/call\.unregisterCallback\(it\)/);
+assert.match(native,/callbacks\.clear\(\)/);
+assert.match(native,/fun callCount\(\)/);
+assert.match(activity,/defaultDialerPackage != packageName/);
+for(const method of ['disconnectCurrentCall','sendCallDtmf']) assert.match(plugin,new RegExp('@PluginMethod fun '+method+'\\('));
+assert.match(plugin,/INVALID_DTMF_DIGIT/);
+console.log('PASS: call lifecycle cleanup, role guard, DTMF validation and control APIs');

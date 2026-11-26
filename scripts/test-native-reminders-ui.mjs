@@ -1,0 +1,16 @@
+import assert from 'node:assert/strict';
+import {readFileSync} from 'node:fs';
+const read=p=>readFileSync(new URL('../'+p,import.meta.url),'utf8');
+const screen=read('src/app/features/reminders.component.ts');
+const service=read('src/app/core/native-reminders.service.ts');
+const plugin=read('android-native/kotlin/SvaraAndroidPlugin.kt');
+assert.match(screen,/ngOnInit\(\)\{if\(this\.nativeReminders\.supported\)void this\.nativeReminders\.refresh\(\);\}/);
+assert.match(screen,/nativeReminders\.remove\(alarm\.nativeId\)/);
+assert.match(screen,/nativeReminders\.add\(this\.alarmName\(\),this\.alarmAt\(\)\)/);
+assert.match(screen,/imports:\[DatePipe,IconComponent\]/);
+assert.match(service,/getReminderNotificationStatus/);
+assert.match(service,/openReminderNotificationSettings/);
+assert.match(plugin,/fun getReminderNotificationStatus/);
+assert.match(plugin,/fun openReminderNotificationSettings/);
+assert.match(plugin,/put\("notificationsEnabled"/);
+console.log('PASS: native reminders create/list/cancel UI, status, Android notification settings wiring');

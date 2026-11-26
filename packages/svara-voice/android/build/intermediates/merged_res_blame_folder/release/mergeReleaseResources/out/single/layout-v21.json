@@ -1,0 +1,18 @@
+[
+    {
+        "merged": "in.picsecure.svara.voice.picsecure-svara-voice-release-35:/layout-v21/notification_template_icon_group.xml",
+        "source": "in.picsecure.svara.voice.picsecure-svara-voice-core-1.15.0-9:/layout-v21/notification_template_icon_group.xml"
+    },
+    {
+        "merged": "in.picsecure.svara.voice.picsecure-svara-voice-release-35:/layout-v21/notification_action_tombstone.xml",
+        "source": "in.picsecure.svara.voice.picsecure-svara-voice-core-1.15.0-9:/layout-v21/notification_action_tombstone.xml"
+    },
+    {
+        "merged": "in.picsecure.svara.voice.picsecure-svara-voice-release-35:/layout-v21/notification_action.xml",
+        "source": "in.picsecure.svara.voice.picsecure-svara-voice-core-1.15.0-9:/layout-v21/notification_action.xml"
+    },
+    {
+        "merged": "in.picsecure.svara.voice.picsecure-svara-voice-release-35:/layout-v21/notification_template_custom_big.xml",
+        "source": "in.picsecure.svara.voice.picsecure-svara-voice-core-1.15.0-9:/layout-v21/notification_template_custom_big.xml"
+    }
+]

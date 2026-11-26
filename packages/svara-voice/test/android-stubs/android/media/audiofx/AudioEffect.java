@@ -1,0 +1,1 @@
+package android.media.audiofx; public class AudioEffect { public int setEnabled(boolean e){return 0;} public boolean getEnabled(){return true;} public void release(){} }

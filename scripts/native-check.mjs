@@ -1,0 +1,11 @@
+import {readFileSync,existsSync} from 'node:fs';import assert from 'node:assert/strict';
+const file=p=>readFileSync(new URL('../'+p,import.meta.url),'utf8');
+const script=file('scripts/install-android-bridge.mjs');const plugin=file('android-native/kotlin/SvaraAndroidPlugin.kt');const listener=file('android-native/kotlin/SvaraNotificationListener.kt');
+assert.match(script,/registerPlugin\(SvaraAndroidPlugin::class\.java\)/);
+assert.match(script,/SvaraNotificationListener/);
+assert.match(script,/if\(!xml\.includes/);
+assert.doesNotMatch(script,/uses-permission android:name="android\.permission\.READ_SMS"/);
+assert.match(plugin,/SMS_REQUIRES_ELIGIBLE_ROLE_AND_PLAY_POLICY_APPROVAL/);
+assert.match(listener,/activeNotifications/);
+assert.doesNotMatch(listener,/SharedPreferences|SQLiteDatabase|FileOutputStream/);
+console.log('PASS: native install script, listener manifest, restricted SMS gate, no persistent notification storage');

@@ -1,0 +1,102 @@
+-- Merging decision tree log ---
+manifest
+ADDED from C:\Users\anant\Desktop\Projects\PicSecure-AI-Assist-Svara\PicSecure-Svara\packages\svara-voice\android\src\main\AndroidManifest.xml:2:1-42:12
+INJECTED from C:\Users\anant\Desktop\Projects\PicSecure-AI-Assist-Svara\PicSecure-Svara\packages\svara-voice\android\src\main\AndroidManifest.xml:2:1-42:12
+	package
+		INJECTED from C:\Users\anant\Desktop\Projects\PicSecure-AI-Assist-Svara\PicSecure-Svara\packages\svara-voice\android\src\main\AndroidManifest.xml
+	xmlns:android
+		ADDED from C:\Users\anant\Desktop\Projects\PicSecure-AI-Assist-Svara\PicSecure-Svara\packages\svara-voice\android\src\main\AndroidManifest.xml:2:11-69
+uses-permission#android.permission.RECORD_AUDIO
+ADDED from C:\Users\anant\Desktop\Projects\PicSecure-AI-Assist-Svara\PicSecure-Svara\packages\svara-voice\android\src\main\AndroidManifest.xml:3:5-71
+	android:name
+		ADDED from C:\Users\anant\Desktop\Projects\PicSecure-AI-Assist-Svara\PicSecure-Svara\packages\svara-voice\android\src\main\AndroidManifest.xml:3:22-68
+uses-permission#android.permission.FOREGROUND_SERVICE
+ADDED from C:\Users\anant\Desktop\Projects\PicSecure-AI-Assist-Svara\PicSecure-Svara\packages\svara-voice\android\src\main\AndroidManifest.xml:5:5-77
+	android:name
+		ADDED from C:\Users\anant\Desktop\Projects\PicSecure-AI-Assist-Svara\PicSecure-Svara\packages\svara-voice\android\src\main\AndroidManifest.xml:5:22-74
+uses-permission#android.permission.FOREGROUND_SERVICE_MICROPHONE
+ADDED from C:\Users\anant\Desktop\Projects\PicSecure-AI-Assist-Svara\PicSecure-Svara\packages\svara-voice\android\src\main\AndroidManifest.xml:6:5-88
+	android:name
+		ADDED from C:\Users\anant\Desktop\Projects\PicSecure-AI-Assist-Svara\PicSecure-Svara\packages\svara-voice\android\src\main\AndroidManifest.xml:6:22-85
+uses-permission#android.permission.POST_NOTIFICATIONS
+ADDED from C:\Users\anant\Desktop\Projects\PicSecure-AI-Assist-Svara\PicSecure-Svara\packages\svara-voice\android\src\main\AndroidManifest.xml:7:5-77
+	android:name
+		ADDED from C:\Users\anant\Desktop\Projects\PicSecure-AI-Assist-Svara\PicSecure-Svara\packages\svara-voice\android\src\main\AndroidManifest.xml:7:22-74
+uses-permission#android.permission.RECEIVE_BOOT_COMPLETED
+ADDED from C:\Users\anant\Desktop\Projects\PicSecure-AI-Assist-Svara\PicSecure-Svara\packages\svara-voice\android\src\main\AndroidManifest.xml:9:5-81
+	android:name
+		ADDED from C:\Users\anant\Desktop\Projects\PicSecure-AI-Assist-Svara\PicSecure-Svara\packages\svara-voice\android\src\main\AndroidManifest.xml:9:22-78
+uses-permission#android.permission.SYSTEM_ALERT_WINDOW
+ADDED from C:\Users\anant\Desktop\Projects\PicSecure-AI-Assist-Svara\PicSecure-Svara\packages\svara-voice\android\src\main\AndroidManifest.xml:11:5-78
+	android:name
+		ADDED from C:\Users\anant\Desktop\Projects\PicSecure-AI-Assist-Svara\PicSecure-Svara\packages\svara-voice\android\src\main\AndroidManifest.xml:11:22-75
+uses-permission#android.permission.MODIFY_AUDIO_SETTINGS
+ADDED from C:\Users\anant\Desktop\Projects\PicSecure-AI-Assist-Svara\PicSecure-Svara\packages\svara-voice\android\src\main\AndroidManifest.xml:13:5-80
+	android:name
+		ADDED from C:\Users\anant\Desktop\Projects\PicSecure-AI-Assist-Svara\PicSecure-Svara\packages\svara-voice\android\src\main\AndroidManifest.xml:13:22-77
+queries
+ADDED from C:\Users\anant\Desktop\Projects\PicSecure-AI-Assist-Svara\PicSecure-Svara\packages\svara-voice\android\src\main\AndroidManifest.xml:14:5-18:15
+intent#action:name:android.intent.action.TTS_SERVICE
+ADDED from C:\Users\anant\Desktop\Projects\PicSecure-AI-Assist-Svara\PicSecure-Svara\packages\svara-voice\android\src\main\AndroidManifest.xml:15:9-85
+action#android.intent.action.TTS_SERVICE
+ADDED from C:\Users\anant\Desktop\Projects\PicSecure-AI-Assist-Svara\PicSecure-Svara\packages\svara-voice\android\src\main\AndroidManifest.xml:15:17-76
+	android:name
+		ADDED from C:\Users\anant\Desktop\Projects\PicSecure-AI-Assist-Svara\PicSecure-Svara\packages\svara-voice\android\src\main\AndroidManifest.xml:15:25-73
+intent#action:name:android.speech.RecognitionService
+ADDED from C:\Users\anant\Desktop\Projects\PicSecure-AI-Assist-Svara\PicSecure-Svara\packages\svara-voice\android\src\main\AndroidManifest.xml:17:9-85
+action#android.speech.RecognitionService
+ADDED from C:\Users\anant\Desktop\Projects\PicSecure-AI-Assist-Svara\PicSecure-Svara\packages\svara-voice\android\src\main\AndroidManifest.xml:17:17-76
+	android:name
+		ADDED from C:\Users\anant\Desktop\Projects\PicSecure-AI-Assist-Svara\PicSecure-Svara\packages\svara-voice\android\src\main\AndroidManifest.xml:17:25-73
+application
+ADDED from C:\Users\anant\Desktop\Projects\PicSecure-AI-Assist-Svara\PicSecure-Svara\packages\svara-voice\android\src\main\AndroidManifest.xml:19:5-41:19
+service#in.picsecure.svara.voice.SvaraWakeService
+ADDED from C:\Users\anant\Desktop\Projects\PicSecure-AI-Assist-Svara\PicSecure-Svara\packages\svara-voice\android\src\main\AndroidManifest.xml:20:9-23:58
+	android:exported
+		ADDED from C:\Users\anant\Desktop\Projects\PicSecure-AI-Assist-Svara\PicSecure-Svara\packages\svara-voice\android\src\main\AndroidManifest.xml:22:13-37
+	android:foregroundServiceType
+		ADDED from C:\Users\anant\Desktop\Projects\PicSecure-AI-Assist-Svara\PicSecure-Svara\packages\svara-voice\android\src\main\AndroidManifest.xml:23:13-55
+	android:name
+		ADDED from C:\Users\anant\Desktop\Projects\PicSecure-AI-Assist-Svara\PicSecure-Svara\packages\svara-voice\android\src\main\AndroidManifest.xml:21:13-69
+activity#in.picsecure.svara.voice.AssistActivity
+ADDED from C:\Users\anant\Desktop\Projects\PicSecure-AI-Assist-Svara\PicSecure-Svara\packages\svara-voice\android\src\main\AndroidManifest.xml:26:9-34:105
+	android:excludeFromRecents
+		ADDED from C:\Users\anant\Desktop\Projects\PicSecure-AI-Assist-Svara\PicSecure-Svara\packages\svara-voice\android\src\main\AndroidManifest.xml:32:13-46
+	android:launchMode
+		ADDED from C:\Users\anant\Desktop\Projects\PicSecure-AI-Assist-Svara\PicSecure-Svara\packages\svara-voice\android\src\main\AndroidManifest.xml:31:13-48
+	android:noHistory
+		ADDED from C:\Users\anant\Desktop\Projects\PicSecure-AI-Assist-Svara\PicSecure-Svara\packages\svara-voice\android\src\main\AndroidManifest.xml:33:13-38
+	android:exported
+		ADDED from C:\Users\anant\Desktop\Projects\PicSecure-AI-Assist-Svara\PicSecure-Svara\packages\svara-voice\android\src\main\AndroidManifest.xml:28:13-37
+	android:configChanges
+		ADDED from C:\Users\anant\Desktop\Projects\PicSecure-AI-Assist-Svara\PicSecure-Svara\packages\svara-voice\android\src\main\AndroidManifest.xml:34:13-102
+	android:theme
+		ADDED from C:\Users\anant\Desktop\Projects\PicSecure-AI-Assist-Svara\PicSecure-Svara\packages\svara-voice\android\src\main\AndroidManifest.xml:29:13-72
+	android:taskAffinity
+		ADDED from C:\Users\anant\Desktop\Projects\PicSecure-AI-Assist-Svara\PicSecure-Svara\packages\svara-voice\android\src\main\AndroidManifest.xml:30:13-36
+	android:name
+		ADDED from C:\Users\anant\Desktop\Projects\PicSecure-AI-Assist-Svara\PicSecure-Svara\packages\svara-voice\android\src\main\AndroidManifest.xml:27:13-67
+receiver#in.picsecure.svara.voice.WakeBootReceiver
+ADDED from C:\Users\anant\Desktop\Projects\PicSecure-AI-Assist-Svara\PicSecure-Svara\packages\svara-voice\android\src\main\AndroidManifest.xml:35:9-40:20
+	android:exported
+		ADDED from C:\Users\anant\Desktop\Projects\PicSecure-AI-Assist-Svara\PicSecure-Svara\packages\svara-voice\android\src\main\AndroidManifest.xml:35:76-99
+	android:name
+		ADDED from C:\Users\anant\Desktop\Projects\PicSecure-AI-Assist-Svara\PicSecure-Svara\packages\svara-voice\android\src\main\AndroidManifest.xml:35:19-75
+intent-filter#action:name:android.intent.action.BOOT_COMPLETED+action:name:android.intent.action.MY_PACKAGE_REPLACED
+ADDED from C:\Users\anant\Desktop\Projects\PicSecure-AI-Assist-Svara\PicSecure-Svara\packages\svara-voice\android\src\main\AndroidManifest.xml:36:13-39:29
+action#android.intent.action.BOOT_COMPLETED
+ADDED from C:\Users\anant\Desktop\Projects\PicSecure-AI-Assist-Svara\PicSecure-Svara\packages\svara-voice\android\src\main\AndroidManifest.xml:37:17-79
+	android:name
+		ADDED from C:\Users\anant\Desktop\Projects\PicSecure-AI-Assist-Svara\PicSecure-Svara\packages\svara-voice\android\src\main\AndroidManifest.xml:37:25-76
+action#android.intent.action.MY_PACKAGE_REPLACED
+ADDED from C:\Users\anant\Desktop\Projects\PicSecure-AI-Assist-Svara\PicSecure-Svara\packages\svara-voice\android\src\main\AndroidManifest.xml:38:17-84
+	android:name
+		ADDED from C:\Users\anant\Desktop\Projects\PicSecure-AI-Assist-Svara\PicSecure-Svara\packages\svara-voice\android\src\main\AndroidManifest.xml:38:25-81
+uses-sdk
+INJECTED from C:\Users\anant\Desktop\Projects\PicSecure-AI-Assist-Svara\PicSecure-Svara\packages\svara-voice\android\src\main\AndroidManifest.xml reason: use-sdk injection requested
+INJECTED from C:\Users\anant\Desktop\Projects\PicSecure-AI-Assist-Svara\PicSecure-Svara\packages\svara-voice\android\src\main\AndroidManifest.xml
+INJECTED from C:\Users\anant\Desktop\Projects\PicSecure-AI-Assist-Svara\PicSecure-Svara\packages\svara-voice\android\src\main\AndroidManifest.xml
+	android:targetSdkVersion
+		INJECTED from C:\Users\anant\Desktop\Projects\PicSecure-AI-Assist-Svara\PicSecure-Svara\packages\svara-voice\android\src\main\AndroidManifest.xml
+	android:minSdkVersion
+		INJECTED from C:\Users\anant\Desktop\Projects\PicSecure-AI-Assist-Svara\PicSecure-Svara\packages\svara-voice\android\src\main\AndroidManifest.xml

@@ -1,0 +1,10 @@
+import assert from 'node:assert/strict';
+import {readFileSync} from 'node:fs';
+const parser=readFileSync('src/app/core/offline-intents.ts','utf8');
+const voice=readFileSync('src/app/core/voice.service.ts','utf8');
+assert.match(parser,/messageMatch=q\.match/);
+assert.match(parser,/message:custom/);
+assert.match(voice,/pendingRejectMessage/);
+assert.match(voice,/message:intent\.message\|\|/);
+assert.match(voice,/NativeActions\.composeSms/);
+console.log('v5.4 SMS reply source checks passed');

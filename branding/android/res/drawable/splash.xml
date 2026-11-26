@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Window background behind the WebView while it loads: same colour and mark as the system splash. -->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:drawable="@color/svara_splash_background"/>
+    <item android:gravity="center" android:width="192dp" android:height="192dp" android:drawable="@drawable/svara_splash_icon"/>
+</layer-list>

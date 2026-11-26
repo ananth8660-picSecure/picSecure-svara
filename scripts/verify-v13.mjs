@@ -1,0 +1,20 @@
+import assert from 'node:assert/strict';
+import {readFileSync} from 'node:fs';
+const get=p=>readFileSync(p,'utf8');
+const v=get('src/app/core/voice.service.ts');
+const i=get('src/app/core/offline-intents.ts');
+const p=JSON.parse(get('package.json'));
+assert.match(v,/Microphone permission is off/);
+assert.match(v,/Voice on this browser needs internet/);
+assert.match(v,/I didn’t hear anything/);
+assert.match(v,/if\(e\.error!=='aborted'\)/,'a stop on purpose ("aborted") is never shown as an error');
+assert.ok(!/Speech recognition error: /.test(v),'no raw browser error codes on screen');
+// Texts that name the language more than once fill in every {lang}.
+const a=get('src/app/features/assistant.component.ts');
+assert.ok(!/voiceMissing(Android|Other)\)\.replace\('\{lang\}'/.test(a)&&/voiceMissingOther\)\.replaceAll\('\{lang\}'/.test(a));
+assert.match(i,/type:'wake'/);
+assert.match(i,/type:'dial'/);
+assert.match(i,/type:'alarm'/);
+assert.equal(p.scripts['android:prepare'],'node scripts/prepare-android.mjs');
+assert.match(get('scripts/prepare-android.mjs'),/existsSync\('android'\)/);
+console.log('PASS v1.3: error handling, offline intents, portable Android setup');

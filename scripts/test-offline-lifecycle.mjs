@@ -1,0 +1,10 @@
+import assert from 'node:assert/strict';
+import {readFileSync} from 'node:fs';
+const voice=readFileSync(new URL('../src/app/core/voice.service.ts',import.meta.url),'utf8');
+const kotlin=readFileSync(new URL('../android-native/kotlin/SvaraOfflineSpeechPlugin.kt',import.meta.url),'utf8');
+assert.match(kotlin,/import androidx\.core\.content\.ContextCompat/);
+assert.match(voice,/private speechRequestToken=0/);
+assert.match(voice,/const token=\+\+this\.speechRequestToken/);
+assert.ok((voice.match(/if\(token!==this\.speechRequestToken\)return/g)||[]).length>=4);
+assert.match(voice,/stop\(\)\{this\.speechRequestToken\+\+/);
+console.log('PASS offline voice cancellation lifecycle source checks');

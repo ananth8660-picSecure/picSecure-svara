@@ -1,0 +1,2 @@
+in.picsecure.svara.voice
+drawable svara_wake_notification

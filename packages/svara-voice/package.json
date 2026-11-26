@@ -1,0 +1,18 @@
+{
+  "name": "@picsecure/svara-voice",
+  "version": "0.1.0",
+  "description": "On-device voice for Svara: noise-suppressed capture, offline recognition, Voice ID and text-to-speech (Capacitor 7, Android).",
+  "license": "UNLICENSED",
+  "private": true,
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": ["dist", "android/src/main", "android/build.gradle", "android/proguard-rules.pro", "bin", "README.md"],
+  "bin": { "svara-install-models": "bin/install-models.mjs" },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test:kotlin": "node test/run-kotlin-tests.mjs"
+  },
+  "capacitor": { "android": { "src": "android" } },
+  "peerDependencies": { "@capacitor/core": ">=7.0.0" }
+}

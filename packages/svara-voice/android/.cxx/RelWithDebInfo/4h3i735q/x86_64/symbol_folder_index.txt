@@ -1,0 +1,1 @@
+C:\Users\anant\Desktop\Projects\PicSecure-AI-Assist-Svara\PicSecure-Svara\packages\svara-voice\android\build\intermediates\cxx\RelWithDebInfo\4h3i735q\obj\x86_64

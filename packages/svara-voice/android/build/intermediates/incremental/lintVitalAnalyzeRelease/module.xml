@@ -1,0 +1,18 @@
+<lint-module
+    format="1"
+    dir="C:\Users\anant\Desktop\Projects\PicSecure-AI-Assist-Svara\PicSecure-Svara\packages\svara-voice\android"
+    name=":picsecure-svara-voice"
+    type="LIBRARY"
+    maven="android:picsecure-svara-voice:unspecified"
+    agpVersion="8.7.2"
+    buildFolder="build"
+    bootClassPath="C:\Users\anant\.svara\android-sdk\platforms\android-35\android.jar;C:\Users\anant\.svara\android-sdk\build-tools\34.0.0\core-lambda-stubs.jar"
+    javaSourceLevel="21"
+    compileTarget="android-35"
+    neverShrinking="true">
+  <lintOptions
+      absolutePaths="true"
+      checkReleaseBuilds="true"
+      explainIssues="true"/>
+  <variant name="release"/>
+</lint-module>

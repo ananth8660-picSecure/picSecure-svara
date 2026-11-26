@@ -1,0 +1,14 @@
+import assert from 'node:assert/strict';
+import {readFileSync} from 'node:fs';
+const read=(f)=>readFileSync(new URL('../'+f,import.meta.url),'utf8');
+const installer=read('scripts/install-android-bridge.mjs');
+assert.match(installer,/SvaraBootReceiver.*android:enabled="true" android:exported="true"/);
+assert.match(installer,/android.intent.action.MY_PACKAGE_REPLACED/);
+const boot=read('android-native/kotlin/SvaraBootReceiver.kt');
+assert.match(boot,/ACTION_MY_PACKAGE_REPLACED/);
+const receiver=read('android-native/kotlin/SvaraReminderReceiver.kt');
+assert.match(receiver,/firstOrNull/);
+assert.match(receiver,/scheduled.second > System.currentTimeMillis/);
+const plugin=read('android-native/kotlin/SvaraAndroidPlugin.kt');
+assert.match(plugin,/put\("cancelled", exists\)/);
+console.log('PASS: reboot and app-update restore, stale broadcast guard, cancellation truthfulness');

@@ -1,0 +1,10 @@
+import {readFileSync} from 'node:fs';
+import assert from 'node:assert/strict';
+const source=readFileSync(new URL('../android-native/kotlin/SvaraAndroidPlugin.kt',import.meta.url),'utf8');
+assert.match(source, /fun getCallControlStatus\(call: PluginCall\)/);
+assert.match(source, /put\("incomingCallControlAvailable", isDialer && SvaraInCallService.incoming\(\) != null\)/);
+assert.match(source, /fun openDefaultDialerSettings\(call: PluginCall\)/);
+assert.match(source, /put\("changedRole", false\)/);
+assert.match(source, /fun rejectIncomingCall\(call: PluginCall\)/);
+assert.match(source, /fun answerIncomingCall\(call: PluginCall\)/);
+console.log('Call capability role-gated contract passed');

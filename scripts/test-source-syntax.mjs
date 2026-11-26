@@ -1,0 +1,11 @@
+import {readFileSync} from 'node:fs';
+import {join,resolve} from 'node:path';
+import assert from 'node:assert/strict';
+const root=resolve(import.meta.dirname,'..');
+const voice=readFileSync(join(root,'src/app/core/voice.service.ts'),'utf8');
+assert.ok(!voice.includes('\\n else if'), 'Literal escaped newline would break TypeScript parsing');
+assert.match(voice,/scheduleCalendarReminder/);
+const manifest=readFileSync(join(root,'scripts/install-android-bridge.mjs'),'utf8');
+assert.match(manifest,/addPermission\('POST_NOTIFICATIONS'\)/);
+assert.match(manifest,/SvaraReminderReceiver/);
+console.log('PASS: source syntax regression guard and Android reminder manifest wiring');

@@ -1,0 +1,10 @@
+import assert from 'node:assert/strict';
+import {readFileSync} from 'node:fs';
+const v=readFileSync('src/app/core/voice.service.ts','utf8');
+const a=readFileSync('src/app/core/alarms.service.ts','utf8');
+assert.match(v,/awaitingPhoneNumber/);
+assert.match(v,/call\|dial\|phone/);
+assert.match(a,/const saved=this.persist/);
+assert.match(a,/return saved;/);
+assert.match(a,/local storage unavailable/);
+console.log('PASS v1.4 follow-up, privacy and alarm persistence checks');

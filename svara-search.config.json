@@ -1,0 +1,5 @@
+{
+  "$comment": "Svara web answers server (npm run search:deploy -- --project <firebase-project-id>). The Brave key is NOT here: it is stored in Google Secret Manager on deploy.",
+  "url": "",
+  "origins": []
+}

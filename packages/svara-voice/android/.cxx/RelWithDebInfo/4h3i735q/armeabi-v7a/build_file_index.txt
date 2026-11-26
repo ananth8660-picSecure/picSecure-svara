@@ -1,0 +1,1 @@
+C:\Users\anant\Desktop\Projects\PicSecure-AI-Assist-Svara\PicSecure-Svara\packages\svara-voice\android\src\main\cpp\CMakeLists.txt

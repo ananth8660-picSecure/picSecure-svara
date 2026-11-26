@@ -1,0 +1,12 @@
+import {readFileSync} from 'node:fs';
+import assert from 'node:assert/strict';
+const native=readFileSync(new URL('../android-native/kotlin/SvaraInCallService.kt',import.meta.url),'utf8');
+const plugin=readFileSync(new URL('../android-native/kotlin/SvaraAndroidPlugin.kt',import.meta.url),'utf8');
+const voice=readFileSync(new URL('../src/app/core/voice.service.ts',import.meta.url),'utf8');
+assert.match(native,/rejectIncomingWithCaller/);
+assert.match(native,/call\.details\?\.handle/);
+assert.match(plugin,/put\("callerNumber", result\.number/);
+assert.match(voice,/const recipient=number\|\|r\.callerNumber/);
+assert.match(voice,/this\.awaitingRejectMessageNumber=true/);
+assert.match(voice,/NativeActions\.composeSms/);
+console.log('Caller-aware reject-and-reply source contract passed');

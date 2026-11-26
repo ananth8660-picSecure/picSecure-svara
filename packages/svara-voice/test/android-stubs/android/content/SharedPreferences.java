@@ -1,0 +1,1 @@
+package android.content; public interface SharedPreferences { boolean getBoolean(String k,boolean d); String getString(String k,String d); long getLong(String k,long d); Editor edit(); interface Editor { Editor putBoolean(String k,boolean v); Editor putString(String k,String v); Editor putLong(String k,long v); void apply(); } }

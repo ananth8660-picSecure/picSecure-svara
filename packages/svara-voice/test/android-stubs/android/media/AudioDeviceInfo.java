@@ -1,0 +1,1 @@
+package android.media; public class AudioDeviceInfo { public static final int TYPE_WIRED_HEADSET=3,TYPE_USB_HEADSET=22,TYPE_BLUETOOTH_SCO=7,TYPE_BLE_HEADSET=26; public int getType(){return 0;} public CharSequence getProductName(){return "";} }

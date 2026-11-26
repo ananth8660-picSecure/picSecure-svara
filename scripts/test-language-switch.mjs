@@ -1,0 +1,12 @@
+import assert from 'node:assert/strict';
+import {readFileSync} from 'node:fs';
+const path=new URL('../src/app/core/language-switch.ts',import.meta.url);
+const src=readFileSync(path,'utf8');
+const voice=readFileSync(new URL('../src/app/core/voice.service.ts',import.meta.url),'utf8');
+const ui=readFileSync(new URL('../src/app/features/settings.component.ts',import.meta.url),'utf8');
+assert.match(src,/parseLanguageSwitch/);
+assert.match(src,/te-IN/);assert.match(src,/hi-IN/);assert.match(src,/en-IN/);
+assert.match(voice,/requestedLanguage=(?:answerAgain\?null:)?parseLanguageSwitch\(command\)/);
+assert.match(voice,/this.pref.language.set\(language\)/);
+assert.match(ui,/voice.setVoiceLanguage/);
+console.log('PASS language switch UI and voice integration');

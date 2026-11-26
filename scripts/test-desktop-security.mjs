@@ -1,0 +1,14 @@
+import {readFileSync} from 'node:fs';
+import assert from 'node:assert/strict';
+const code=readFileSync(new URL('../desktop/main.cjs',import.meta.url),'utf8');
+assert.match(code,/contextIsolation: true/);
+assert.match(code,/sandbox: true/);
+assert.match(code,/nodeIntegration: false/);
+assert.match(code,/setPermissionRequestHandler/);
+assert.match(code,/setPermissionCheckHandler/);
+assert.match(code,/permission === 'media'/);
+assert.match(code,/mediaTypes\.includes\('video'\)/);
+assert.match(code,/parsed\.hostname !== 'app'/);
+assert.match(code,/path\.resolve\(root/);
+assert.match(code,/setWindowOpenHandler/);
+console.log('Desktop sandbox and permission source checks passed');

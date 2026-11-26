@@ -1,0 +1,44 @@
+name: Verify web and Android debug build
+on:
+  workflow_dispatch:
+  push:
+    branches: [main, staging]
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22.16.0'
+      - name: Install dependencies
+        run: |
+          if [ -f package-lock.json ]; then npm ci --no-audit --no-fund; else npm install --no-audit --no-fund; fi
+      - name: Source regression checks
+        run: npm run verify:all
+      - name: Angular production build
+        run: npm run build
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '21'
+      - uses: android-actions/setup-android@v3
+      - name: Install Android platform and build tools
+        run: sdkmanager 'platforms;android-35' 'build-tools;35.0.0'
+      - name: Generate Android project and register native bridge
+        run: |
+          npx cap add android
+          npm run android:bridge
+          npx cap sync android
+      - name: Compile Android debug APK
+        working-directory: android
+        run: chmod +x gradlew && ./gradlew assembleDebug --no-daemon
+      - uses: actions/upload-artifact@v4
+        with:
+          name: svara-debug-apk
+          path: android/app/build/outputs/apk/debug/*.apk
+          if-no-files-found: error

@@ -1,0 +1,38 @@
+{
+  "buildFiles": [
+    "C:\\Users\\anant\\Desktop\\Projects\\PicSecure-AI-Assist-Svara\\PicSecure-Svara\\packages\\svara-voice\\android\\src\\main\\cpp\\CMakeLists.txt"
+  ],
+  "cleanCommandsComponents": [
+    [
+      "C:\\Users\\anant\\.svara\\android-sdk\\cmake\\3.22.1\\bin\\ninja.exe",
+      "-C",
+      "C:\\Users\\anant\\Desktop\\Projects\\PicSecure-AI-Assist-Svara\\PicSecure-Svara\\packages\\svara-voice\\android\\.cxx\\Debug\\5k6g4d6s\\x86",
+      "clean"
+    ]
+  ],
+  "buildTargetsCommandComponents": [
+    "C:\\Users\\anant\\.svara\\android-sdk\\cmake\\3.22.1\\bin\\ninja.exe",
+    "-C",
+    "C:\\Users\\anant\\Desktop\\Projects\\PicSecure-AI-Assist-Svara\\PicSecure-Svara\\packages\\svara-voice\\android\\.cxx\\Debug\\5k6g4d6s\\x86",
+    "{LIST_OF_TARGETS_TO_BUILD}"
+  ],
+  "libraries": {
+    "svara_denoise::@6890427a1f51a3e7e1df": {
+      "toolchain": "toolchain",
+      "abi": "x86",
+      "artifactName": "svara_denoise",
+      "output": "C:\\Users\\anant\\Desktop\\Projects\\PicSecure-AI-Assist-Svara\\PicSecure-Svara\\packages\\svara-voice\\android\\build\\intermediates\\cxx\\Debug\\5k6g4d6s\\obj\\x86\\libsvara_denoise.so",
+      "runtimeFiles": []
+    }
+  },
+  "toolchains": {
+    "toolchain": {
+      "cCompilerExecutable": "C:\\Users\\anant\\.svara\\android-sdk\\ndk\\27.0.12077973\\toolchains\\llvm\\prebuilt\\windows-x86_64\\bin\\clang.exe",
+      "cppCompilerExecutable": "C:\\Users\\anant\\.svara\\android-sdk\\ndk\\27.0.12077973\\toolchains\\llvm\\prebuilt\\windows-x86_64\\bin\\clang++.exe"
+    }
+  },
+  "cFileExtensions": [
+    "c"
+  ],
+  "cppFileExtensions": []
+}

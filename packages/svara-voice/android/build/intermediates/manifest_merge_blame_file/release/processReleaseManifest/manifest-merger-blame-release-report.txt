@@ -1,0 +1,79 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="in.picsecure.svara.voice" >
+4
+5    <uses-sdk android:minSdkVersion="23" />
+6
+7    <uses-permission android:name="android.permission.RECORD_AUDIO" />
+7-->C:\Users\anant\Desktop\Projects\PicSecure-AI-Assist-Svara\PicSecure-Svara\packages\svara-voice\android\src\main\AndroidManifest.xml:3:5-71
+7-->C:\Users\anant\Desktop\Projects\PicSecure-AI-Assist-Svara\PicSecure-Svara\packages\svara-voice\android\src\main\AndroidManifest.xml:3:22-68
+8    <!-- "Hey Svara" while the app is closed: a visible, user-started microphone service. -->
+9    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+9-->C:\Users\anant\Desktop\Projects\PicSecure-AI-Assist-Svara\PicSecure-Svara\packages\svara-voice\android\src\main\AndroidManifest.xml:5:5-77
+9-->C:\Users\anant\Desktop\Projects\PicSecure-AI-Assist-Svara\PicSecure-Svara\packages\svara-voice\android\src\main\AndroidManifest.xml:5:22-74
+10    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_MICROPHONE" />
+10-->C:\Users\anant\Desktop\Projects\PicSecure-AI-Assist-Svara\PicSecure-Svara\packages\svara-voice\android\src\main\AndroidManifest.xml:6:5-88
+10-->C:\Users\anant\Desktop\Projects\PicSecure-AI-Assist-Svara\PicSecure-Svara\packages\svara-voice\android\src\main\AndroidManifest.xml:6:22-85
+11    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+11-->C:\Users\anant\Desktop\Projects\PicSecure-AI-Assist-Svara\PicSecure-Svara\packages\svara-voice\android\src\main\AndroidManifest.xml:7:5-77
+11-->C:\Users\anant\Desktop\Projects\PicSecure-AI-Assist-Svara\PicSecure-Svara\packages\svara-voice\android\src\main\AndroidManifest.xml:7:22-74
+12    <!-- After a restart: offer "tap to turn on" (the microphone is never started without the user). -->
+13    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
+13-->C:\Users\anant\Desktop\Projects\PicSecure-AI-Assist-Svara\PicSecure-Svara\packages\svara-voice\android\src\main\AndroidManifest.xml:9:5-81
+13-->C:\Users\anant\Desktop\Projects\PicSecure-AI-Assist-Svara\PicSecure-Svara\packages\svara-voice\android\src\main\AndroidManifest.xml:9:22-78
+14    <!-- Optional, granted by the user in Settings: lets "Hey Svara" open the app directly instead of via a notification. -->
+15    <uses-permission android:name="android.permission.SYSTEM_ALERT_WINDOW" />
+15-->C:\Users\anant\Desktop\Projects\PicSecure-AI-Assist-Svara\PicSecure-Svara\packages\svara-voice\android\src\main\AndroidManifest.xml:11:5-78
+15-->C:\Users\anant\Desktop\Projects\PicSecure-AI-Assist-Svara\PicSecure-Svara\packages\svara-voice\android\src\main\AndroidManifest.xml:11:22-75
+16    <!-- Listening through a Bluetooth/wired headset microphone (e.g. a helmet headset). Install-time permission. -->
+17    <uses-permission android:name="android.permission.MODIFY_AUDIO_SETTINGS" />
+17-->C:\Users\anant\Desktop\Projects\PicSecure-AI-Assist-Svara\PicSecure-Svara\packages\svara-voice\android\src\main\AndroidManifest.xml:13:5-80
+17-->C:\Users\anant\Desktop\Projects\PicSecure-AI-Assist-Svara\PicSecure-Svara\packages\svara-voice\android\src\main\AndroidManifest.xml:13:22-77
+18
+19    <queries>
+19-->C:\Users\anant\Desktop\Projects\PicSecure-AI-Assist-Svara\PicSecure-Svara\packages\svara-voice\android\src\main\AndroidManifest.xml:14:5-18:15
+20        <intent>
+20-->C:\Users\anant\Desktop\Projects\PicSecure-AI-Assist-Svara\PicSecure-Svara\packages\svara-voice\android\src\main\AndroidManifest.xml:15:9-85
+21            <action android:name="android.intent.action.TTS_SERVICE" />
+21-->C:\Users\anant\Desktop\Projects\PicSecure-AI-Assist-Svara\PicSecure-Svara\packages\svara-voice\android\src\main\AndroidManifest.xml:15:17-76
+21-->C:\Users\anant\Desktop\Projects\PicSecure-AI-Assist-Svara\PicSecure-Svara\packages\svara-voice\android\src\main\AndroidManifest.xml:15:25-73
+22        </intent>
+23        <!-- Android's on-device speech recogniser (best in noise). -->
+24        <intent>
+24-->C:\Users\anant\Desktop\Projects\PicSecure-AI-Assist-Svara\PicSecure-Svara\packages\svara-voice\android\src\main\AndroidManifest.xml:17:9-85
+25            <action android:name="android.speech.RecognitionService" />
+25-->C:\Users\anant\Desktop\Projects\PicSecure-AI-Assist-Svara\PicSecure-Svara\packages\svara-voice\android\src\main\AndroidManifest.xml:17:17-76
+25-->C:\Users\anant\Desktop\Projects\PicSecure-AI-Assist-Svara\PicSecure-Svara\packages\svara-voice\android\src\main\AndroidManifest.xml:17:25-73
+26        </intent>
+27    </queries>
+28
+29    <application>
+29-->C:\Users\anant\Desktop\Projects\PicSecure-AI-Assist-Svara\PicSecure-Svara\packages\svara-voice\android\src\main\AndroidManifest.xml:19:5-30:19
+30        <service
+30-->C:\Users\anant\Desktop\Projects\PicSecure-AI-Assist-Svara\PicSecure-Svara\packages\svara-voice\android\src\main\AndroidManifest.xml:20:9-23:58
+31            android:name="in.picsecure.svara.voice.SvaraWakeService"
+31-->C:\Users\anant\Desktop\Projects\PicSecure-AI-Assist-Svara\PicSecure-Svara\packages\svara-voice\android\src\main\AndroidManifest.xml:21:13-69
+32            android:exported="false"
+32-->C:\Users\anant\Desktop\Projects\PicSecure-AI-Assist-Svara\PicSecure-Svara\packages\svara-voice\android\src\main\AndroidManifest.xml:22:13-37
+33            android:foregroundServiceType="microphone" />
+33-->C:\Users\anant\Desktop\Projects\PicSecure-AI-Assist-Svara\PicSecure-Svara\packages\svara-voice\android\src\main\AndroidManifest.xml:23:13-55
+34
+35        <receiver
+35-->C:\Users\anant\Desktop\Projects\PicSecure-AI-Assist-Svara\PicSecure-Svara\packages\svara-voice\android\src\main\AndroidManifest.xml:24:9-29:20
+36            android:name="in.picsecure.svara.voice.WakeBootReceiver"
+36-->C:\Users\anant\Desktop\Projects\PicSecure-AI-Assist-Svara\PicSecure-Svara\packages\svara-voice\android\src\main\AndroidManifest.xml:24:19-75
+37            android:exported="true" >
+37-->C:\Users\anant\Desktop\Projects\PicSecure-AI-Assist-Svara\PicSecure-Svara\packages\svara-voice\android\src\main\AndroidManifest.xml:24:76-99
+38            <intent-filter>
+38-->C:\Users\anant\Desktop\Projects\PicSecure-AI-Assist-Svara\PicSecure-Svara\packages\svara-voice\android\src\main\AndroidManifest.xml:25:13-28:29
+39                <action android:name="android.intent.action.BOOT_COMPLETED" />
+39-->C:\Users\anant\Desktop\Projects\PicSecure-AI-Assist-Svara\PicSecure-Svara\packages\svara-voice\android\src\main\AndroidManifest.xml:26:17-79
+39-->C:\Users\anant\Desktop\Projects\PicSecure-AI-Assist-Svara\PicSecure-Svara\packages\svara-voice\android\src\main\AndroidManifest.xml:26:25-76
+40                <action android:name="android.intent.action.MY_PACKAGE_REPLACED" />
+40-->C:\Users\anant\Desktop\Projects\PicSecure-AI-Assist-Svara\PicSecure-Svara\packages\svara-voice\android\src\main\AndroidManifest.xml:27:17-84
+40-->C:\Users\anant\Desktop\Projects\PicSecure-AI-Assist-Svara\PicSecure-Svara\packages\svara-voice\android\src\main\AndroidManifest.xml:27:25-81
+41            </intent-filter>
+42        </receiver>
+43    </application>
+44
+45</manifest>

@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Before Android 12: the still Svara mark (Android 12+ uses drawable-anydpi-v31/svara_splash_anim.xml, animated). -->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:drawable="@drawable/svara_splash_icon"/>
+</layer-list>

@@ -1,0 +1,76 @@
+export type UiLang='en'|'te'|'hi';
+/**
+ * Account and Trust Center labels. FAQ, Privacy Policy and Terms live in legal-content.ts (single source), loaded only
+ * by the pages that show them, so the long policy text in three languages isn't part of the app's start-up download.
+ */
+export const TEXT={
+ "en": {
+  "profile": "My Profile",
+  "about": "About Svara",
+  "faq": "FAQs",
+  "privacy": "Privacy Policy",
+  "terms": "Terms & Conditions",
+  "capabilities": "Capabilities",
+  "language": "Language",
+  "name": "Display name",
+  "save": "Save profile",
+  "local": "Stored on this device only",
+  "account": "Account",
+  "notConnected": "No account connected",
+  "connect": "Connected apps",
+  "notLinked": "No connected apps configured",
+  "version": "App version",
+  "developer": "Developer",
+  "support": "Support",
+  "legal": "Legal & help",
+  "newVersion": "New version",
+  "updateNow": "Update",
+  "updateRestart": "Restart to update"
+ },
+ "te": {
+  "profile": "నా ప్రొఫైల్",
+  "about": "స్వర గురించి",
+  "faq": "తరచుగా అడిగే ప్రశ్నలు",
+  "privacy": "గోప్యతా విధానం",
+  "terms": "నిబంధనలు & షరతులు",
+  "capabilities": "సామర్థ్యాలు",
+  "language": "భాష",
+  "name": "ప్రదర్శించే పేరు",
+  "save": "ప్రొఫైల్ సేవ్ చేయి",
+  "local": "ఈ పరికరంలో మాత్రమే నిల్వ అవుతుంది",
+  "account": "ఖాతా",
+  "notConnected": "ఖాతా కనెక్ట్ కాలేదు",
+  "connect": "కనెక్ట్ చేసిన యాప్‌లు",
+  "notLinked": "ఇంకా ఏ యాప్ కనెక్ట్ కాలేదు",
+  "version": "యాప్ వెర్షన్",
+  "developer": "అభివృద్ధి చేసినవారు",
+  "support": "సహాయం",
+  "legal": "చట్టపరమైన సమాచారం & సహాయం",
+  "newVersion": "కొత్త వెర్షన్",
+  "updateNow": "అప్‌డేట్ చేయండి",
+  "updateRestart": "రీస్టార్ట్ చేసి అప్‌డేట్"
+ },
+ "hi": {
+  "profile": "मेरी प्रोफ़ाइल",
+  "about": "स्वरा के बारे में",
+  "faq": "अक्सर पूछे जाने वाले प्रश्न",
+  "privacy": "गोपनीयता नीति",
+  "terms": "नियम एवं शर्तें",
+  "capabilities": "क्षमताएँ",
+  "language": "भाषा",
+  "name": "प्रदर्शित नाम",
+  "save": "प्रोफ़ाइल सहेजें",
+  "local": "केवल इस डिवाइस पर सहेजा जाता है",
+  "account": "खाता",
+  "notConnected": "कोई खाता कनेक्ट नहीं है",
+  "connect": "कनेक्टेड ऐप्स",
+  "notLinked": "अभी कोई ऐप कनेक्ट नहीं है",
+  "version": "ऐप संस्करण",
+  "developer": "डेवलपर",
+  "support": "सहायता",
+  "legal": "कानूनी जानकारी और सहायता",
+  "newVersion": "नया वर्शन",
+  "updateNow": "अपडेट करें",
+  "updateRestart": "रीस्टार्ट करके अपडेट"
+ }
+};

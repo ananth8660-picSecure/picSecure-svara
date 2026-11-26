@@ -1,0 +1,12 @@
+import {readFileSync} from 'node:fs';
+import assert from 'node:assert/strict';
+const src=readFileSync(new URL('../src/app/features/recordings.component.ts',import.meta.url),'utf8');
+assert.match(src,/this\.destroyRef\.onDestroy\(\(\)=>this\.shuttingDown=true\)/);
+assert.match(src,/if\(this\.shuttingDown\)return/);
+assert.match(src,/ngOnDestroy\(\)\{this\.shuttingDown=true/);
+assert.match(src,/if\(!item\)\{this\.status\.set\('recNotFound'\);return null;\}/);
+assert.match(src,/inject\(SecureRecordingsService\)/);
+assert.match(src,/play\(\)\.catch/);
+const native=readFileSync(new URL('../android-native/kotlin/SvaraOfflineSpeechPlugin.kt',import.meta.url),'utf8');
+assert.match(native,/ANDROID_13_REQUIRED_FOR_DIAGNOSTICS/);
+console.log('v4.9 lifecycle checks passed');

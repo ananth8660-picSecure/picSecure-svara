@@ -1,0 +1,10 @@
+# ninja log v5
+21	237	8170181747936575	CMakeFiles/svara_denoise.dir/svara_denoise_jni.c.o	1f8ebbb992bea299
+39	262	8170181748413075	CMakeFiles/svara_denoise.dir/rnnoise/rnn.c.o	fc3f6dbc0231aa6a
+79	276	8170181748551075	CMakeFiles/svara_denoise.dir/rnnoise/celt_lpc.c.o	d478be57c9653b0b
+60	326	8170181749064976	CMakeFiles/svara_denoise.dir/rnnoise/rnn_reader.c.o	29a3301beb1fe03d
+49	420	8170181749884871	CMakeFiles/svara_denoise.dir/rnnoise/pitch.c.o	9263a1717dc900d7
+30	467	8170181750471219	CMakeFiles/svara_denoise.dir/rnnoise/rnn_data.c.o	e3ff709c5023544a
+6	565	8170181751327178	CMakeFiles/svara_denoise.dir/rnnoise/denoise.c.o	f6c8e139fda1f994
+69	593	8170181751609811	CMakeFiles/svara_denoise.dir/rnnoise/kiss_fft.c.o	1df944b24f6580e
+593	1060	8170181755877416	C:/Users/anant/Desktop/Projects/PicSecure-AI-Assist-Svara/PicSecure-Svara/packages/svara-voice/android/build/intermediates/cxx/RelWithDebInfo/4h3i735q/obj/armeabi-v7a/libsvara_denoise.so	f9accfaf74ca2b43

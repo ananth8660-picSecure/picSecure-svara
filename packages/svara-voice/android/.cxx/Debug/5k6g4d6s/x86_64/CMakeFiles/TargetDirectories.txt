@@ -1,0 +1,3 @@
+C:/Users/anant/Desktop/Projects/PicSecure-AI-Assist-Svara/PicSecure-Svara/packages/svara-voice/android/.cxx/Debug/5k6g4d6s/x86_64/CMakeFiles/svara_denoise.dir
+C:/Users/anant/Desktop/Projects/PicSecure-AI-Assist-Svara/PicSecure-Svara/packages/svara-voice/android/.cxx/Debug/5k6g4d6s/x86_64/CMakeFiles/edit_cache.dir
+C:/Users/anant/Desktop/Projects/PicSecure-AI-Assist-Svara/PicSecure-Svara/packages/svara-voice/android/.cxx/Debug/5k6g4d6s/x86_64/CMakeFiles/rebuild_cache.dir

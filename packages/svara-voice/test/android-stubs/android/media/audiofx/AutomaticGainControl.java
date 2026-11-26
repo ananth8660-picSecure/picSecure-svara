@@ -1,0 +1,1 @@
+package android.media.audiofx; public class AutomaticGainControl extends AudioEffect { public static boolean isAvailable(){return true;} public static AutomaticGainControl create(int s){return null;} }

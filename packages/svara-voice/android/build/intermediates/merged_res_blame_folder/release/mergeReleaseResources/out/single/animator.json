@@ -1,0 +1,26 @@
+[
+    {
+        "merged": "in.picsecure.svara.voice.picsecure-svara-voice-release-35:/animator/fragment_close_exit.xml",
+        "source": "in.picsecure.svara.voice.picsecure-svara-voice-fragment-1.8.4-18:/animator/fragment_close_exit.xml"
+    },
+    {
+        "merged": "in.picsecure.svara.voice.picsecure-svara-voice-release-35:/animator/fragment_fade_enter.xml",
+        "source": "in.picsecure.svara.voice.picsecure-svara-voice-fragment-1.8.4-18:/animator/fragment_fade_enter.xml"
+    },
+    {
+        "merged": "in.picsecure.svara.voice.picsecure-svara-voice-release-35:/animator/fragment_fade_exit.xml",
+        "source": "in.picsecure.svara.voice.picsecure-svara-voice-fragment-1.8.4-18:/animator/fragment_fade_exit.xml"
+    },
+    {
+        "merged": "in.picsecure.svara.voice.picsecure-svara-voice-release-35:/animator/fragment_open_exit.xml",
+        "source": "in.picsecure.svara.voice.picsecure-svara-voice-fragment-1.8.4-18:/animator/fragment_open_exit.xml"
+    },
+    {
+        "merged": "in.picsecure.svara.voice.picsecure-svara-voice-release-35:/animator/fragment_open_enter.xml",
+        "source": "in.picsecure.svara.voice.picsecure-svara-voice-fragment-1.8.4-18:/animator/fragment_open_enter.xml"
+    },
+    {
+        "merged": "in.picsecure.svara.voice.picsecure-svara-voice-release-35:/animator/fragment_close_enter.xml",
+        "source": "in.picsecure.svara.voice.picsecure-svara-voice-fragment-1.8.4-18:/animator/fragment_close_enter.xml"
+    }
+]

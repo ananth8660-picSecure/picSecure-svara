@@ -1,0 +1,18 @@
+@echo off
+"C:\\Users\\anant\\.svara\\android-sdk\\cmake\\3.22.1\\bin\\cmake.exe" ^
+  "-HC:\\Users\\anant\\Desktop\\Projects\\PicSecure-AI-Assist-Svara\\PicSecure-Svara\\packages\\svara-voice\\android\\src\\main\\cpp" ^
+  "-DCMAKE_SYSTEM_NAME=Android" ^
+  "-DCMAKE_EXPORT_COMPILE_COMMANDS=ON" ^
+  "-DCMAKE_SYSTEM_VERSION=23" ^
+  "-DANDROID_PLATFORM=android-23" ^
+  "-DANDROID_ABI=armeabi-v7a" ^
+  "-DCMAKE_ANDROID_ARCH_ABI=armeabi-v7a" ^
+  "-DANDROID_NDK=C:\\Users\\anant\\.svara\\android-sdk\\ndk\\27.0.12077973" ^
+  "-DCMAKE_ANDROID_NDK=C:\\Users\\anant\\.svara\\android-sdk\\ndk\\27.0.12077973" ^
+  "-DCMAKE_TOOLCHAIN_FILE=C:\\Users\\anant\\.svara\\android-sdk\\ndk\\27.0.12077973\\build\\cmake\\android.toolchain.cmake" ^
+  "-DCMAKE_MAKE_PROGRAM=C:\\Users\\anant\\.svara\\android-sdk\\cmake\\3.22.1\\bin\\ninja.exe" ^
+  "-DCMAKE_LIBRARY_OUTPUT_DIRECTORY=C:\\Users\\anant\\Desktop\\Projects\\PicSecure-AI-Assist-Svara\\PicSecure-Svara\\packages\\svara-voice\\android\\build\\intermediates\\cxx\\Debug\\5k6g4d6s\\obj\\armeabi-v7a" ^
+  "-DCMAKE_RUNTIME_OUTPUT_DIRECTORY=C:\\Users\\anant\\Desktop\\Projects\\PicSecure-AI-Assist-Svara\\PicSecure-Svara\\packages\\svara-voice\\android\\build\\intermediates\\cxx\\Debug\\5k6g4d6s\\obj\\armeabi-v7a" ^
+  "-DCMAKE_BUILD_TYPE=Debug" ^
+  "-BC:\\Users\\anant\\Desktop\\Projects\\PicSecure-AI-Assist-Svara\\PicSecure-Svara\\packages\\svara-voice\\android\\.cxx\\Debug\\5k6g4d6s\\armeabi-v7a" ^
+  -GNinja

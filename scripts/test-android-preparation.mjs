@@ -1,0 +1,10 @@
+import assert from 'node:assert/strict';
+import {readFileSync} from 'node:fs';
+const installer=readFileSync(new URL('./install-bundled-vosk-models.py',import.meta.url),'utf8');
+const prepare=readFileSync(new URL('./prepare-android.mjs',import.meta.url),'utf8');
+const builder=readFileSync(new URL('./build-debug-apk.mjs',import.meta.url),'utf8');
+assert.match(installer,/backup.rename\(target\)/);
+assert.match(installer,/Interrupted prior install/);
+assert.match(prepare,/install-bundled-vosk-models.py/);
+assert.match(builder,/app-debug.apk/);
+console.log('PASS: Android preparation scripts and interrupted model-install recovery');
